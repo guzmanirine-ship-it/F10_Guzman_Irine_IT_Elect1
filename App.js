@@ -1,16 +1,22 @@
-import React from "react";
-import ChatScreen from "./ChatScreen";
-import CommentSection from "./CommentSection";
+import { StatusBar } from 'expo-status-bar';
+import { StyleSheet, Text, View } from 'react-native';
 
 export default function App() {
   return (
-    <>
-      <ChatScreen />
-     <CommentSection />
-    </>
+    <View style={styles.container}>
+      <Text>Cherry Ruth A. Taghoy</Text>
+      <StatusBar style="auto" />
+    </View>
   );
 }
 
-
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#fff',
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+});
 
 
